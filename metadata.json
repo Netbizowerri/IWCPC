@@ -1,0 +1,6 @@
+{
+  "name": "IWCPC International Peace & Development Research Institute",
+  "description": "Independent World Council of Pentecostal Communion (IWCPC) International Peace & Development Research Institute — education, research, and training in global peace, diplomacy, public health, empowerment, intelligence, and conflict studies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
