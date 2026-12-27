@@ -159,12 +159,18 @@ export function DepartmentsPage() {
                     <p className="mt-3 flex-1 text-sm leading-relaxed text-[#42546A]">
                       {dept.excerpt}
                     </p>
-                    <div className="mt-5 flex items-center justify-center gap-3">
+                    <div className="mt-5 flex items-center justify-center gap-2.5">
                       <Link
                         to={`/departments/${dept.slug}`}
-                        className="tactile inline-flex items-center justify-center rounded-lg bg-[#EC6A1E] px-6 py-2.5 text-xs font-bold text-white shadow-[0_8px_18px_-6px_rgba(236,106,30,0.65)] hover:bg-[#D45912]"
+                        className="tactile inline-flex items-center justify-center rounded-lg bg-[#EC6A1E] px-5 py-2.5 text-xs font-bold text-white shadow-[0_8px_18px_-6px_rgba(236,106,30,0.65)] hover:bg-[#D45912]"
                       >
                         Learn More
+                      </Link>
+                      <Link
+                        to={`/apply/${dept.slug}`}
+                        className="tactile inline-flex items-center justify-center rounded-lg border border-[#0065A8]/25 bg-white px-5 py-2.5 text-xs font-bold text-[#0065A8] hover:bg-[#DCEBFF]/70"
+                      >
+                        Apply
                       </Link>
                     </div>
                   </div>

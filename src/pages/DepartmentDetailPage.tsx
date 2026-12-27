@@ -154,21 +154,27 @@ export function DepartmentDetailPage() {
           <aside className="space-y-6 lg:col-span-4">
             <div className="glass-sky-card rounded-3xl p-7">
               <p className="text-xs font-bold tracking-[0.14em] text-[#0065A8]">
-                Direct Inquiry
+                Admissions
               </p>
               <h2 className="mt-2 font-display text-xl font-extrabold text-[#14263C]">
-                Apply or request syllabus
+                Apply to this department
               </h2>
               <p className="mt-2.5 text-sm leading-relaxed text-[#253A52]">
-                Contact our Lagos desk for program schedules, tuition guidance,
-                and partnership inquiries.
+                Complete our dynamic application form tailored specifically to{' '}
+                {department.shortTitle}.
               </p>
               <Link
-                to={`/contact?department=${department.slug}`}
+                to={`/apply/${department.slug}`}
                 className="tactile mt-6 inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[#EC6A1E] px-5 py-3 text-sm font-bold text-white shadow-[0_8px_18px_-6px_rgba(236,106,30,0.65)] hover:bg-[#D45912]"
               >
-                Inquire Now
+                Apply Now
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+              <Link
+                to={`/contact?department=${department.slug}`}
+                className="mt-3 block text-center text-xs font-semibold text-[#0065A8] transition-colors hover:text-[#EC6A1E]"
+              >
+                Have a general question? Contact us
               </Link>
             </div>
 

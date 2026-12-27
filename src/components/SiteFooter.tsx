@@ -77,6 +77,11 @@ export function SiteFooter() {
             </h2>
             <ul className="mt-4 space-y-2.5 text-sm font-medium text-[#14263C]/85">
               <li>
+                <Link to="/apply" className="transition-colors hover:text-[#0065A8]">
+                  Apply Online
+                </Link>
+              </li>
+              <li>
                 <Link
                   to="/privacy-policy"
                   className="transition-colors hover:text-[#0065A8]"

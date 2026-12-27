@@ -6,6 +6,7 @@ import { SiteFooter } from './components/SiteFooter';
 import { SiteHeader } from './components/SiteHeader';
 import { AboutPage } from './pages/AboutPage';
 import { AccountPage } from './pages/AccountPage';
+import { ApplyPage } from './pages/ApplyPage';
 import { ContactPage } from './pages/ContactPage';
 import { DepartmentDetailPage } from './pages/DepartmentDetailPage';
 import { DepartmentsPage } from './pages/DepartmentsPage';
@@ -58,6 +59,8 @@ export default function App() {
             <Route path="/about" element={<AboutPage />} />
             <Route path="/departments" element={<DepartmentsPage />} />
             <Route path="/departments/:slug" element={<DepartmentDetailPage />} />
+            <Route path="/apply" element={<ApplyPage />} />
+            <Route path="/apply/:slug" element={<ApplyPage />} />
             <Route path="/gallery" element={<GalleryPage />} />
             <Route path="/contact" element={<ContactPage />} />
             <Route path="/account" element={<AccountPage />} />
