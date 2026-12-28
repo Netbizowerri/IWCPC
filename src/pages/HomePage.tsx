@@ -15,6 +15,7 @@ import {
 import { HOME_GALLERY_PREVIEW } from '../data/galleryData';
 import { DepartmentVisual } from '../components/DepartmentVisual';
 import { GalleryImageCard } from '../components/GalleryImageCard';
+import { HeroPattern } from '../components/HeroPattern';
 import { TestimonialSection } from '../components/TestimonialSection';
 import { useSavedDepartments } from '../hooks/useSavedDepartments';
 
@@ -31,20 +32,21 @@ export function HomePage() {
   return (
     <main className="animate-page-enter">
       {/* Royal Azure Hero Banner matching original site */}
-      <section className="relative bg-gradient-to-br from-[#005591] via-[#0065A8] to-[#0077BF] pb-24 pt-16 sm:pb-28 sm:pt-20 lg:pb-32 lg:pt-24">
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#005591] via-[#0065A8] to-[#0077BF] pb-24 pt-16 sm:pb-28 sm:pt-20 lg:pb-32 lg:pt-24">
         {!heroFailed && (
           <img
             src={INSTITUTE.heroImage}
             alt={INSTITUTE.heroImageAlt}
             referrerPolicy="no-referrer"
             onError={() => setHeroFailed(true)}
-            className="absolute inset-0 h-full w-full object-cover object-center opacity-22 mix-blend-luminosity"
+            className="absolute inset-0 h-full w-full object-cover object-center opacity-24 mix-blend-luminosity"
           />
         )}
         <div
-          className="absolute inset-0 bg-gradient-to-r from-[#004A80]/92 via-[#0065A8]/82 to-[#0065A8]/60"
+          className="absolute inset-0 bg-gradient-to-r from-[#004A80]/92 via-[#0065A8]/80 to-[#0065A8]/55"
           aria-hidden="true"
         />
+        <HeroPattern />
 
         <div className="relative mx-auto max-w-6xl px-6 lg:px-8">
           <div className="max-w-3xl">
