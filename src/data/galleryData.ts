@@ -25,6 +25,28 @@ export const GALLERY_CATEGORIES: GalleryCategory[] = [
 ];
 
 const RAW_PHOTOS: { url: string; category: Exclude<GalleryCategory, 'All'> }[] = [
+  // Gallery Highlights (Home Page Featured 6)
+  { url: 'https://i.ibb.co/GQCznqST/Whats-App-Image-2026-12-27-at-12-06-14-PM-1.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/qYn3X2fx/Whats-App-Image-2026-12-27-at-12-06-14-PM-2.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/ch4TL3FZ/Whats-App-Image-2026-12-27-at-12-06-15-PM-1.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/bMKLhft1/Whats-App-Image-2026-12-27-at-12-06-12-PM.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/fzJdrZCM/Whats-App-Image-2026-12-27-at-12-06-12-PM.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/svJnZjKZ/Whats-App-Image-2026-12-27-at-12-06-10-PM.jpg', category: 'Featured' },
+
+  // Previous Featured Batch (12:05:36 – 12:05:50)
+  { url: 'https://i.ibb.co/bgFZ2p2V/Whats-App-Image-2026-12-27-at-12-05-36-PM-1.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/HfjJb1m1/Whats-App-Image-2026-12-27-at-12-05-36-PM.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/DH3c0VMZ/Whats-App-Image-2026-12-27-at-12-05-37-PM-1.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/xq4f16Bk/Whats-App-Image-2026-12-27-at-12-05-37-PM.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/twkQmDCg/Whats-App-Image-2026-12-27-at-12-05-38-PM.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/8ggL5G4j/Whats-App-Image-2026-12-27-at-12-05-40-PM.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/BKcNRWwP/Whats-App-Image-2026-12-27-at-12-05-42-PM-1.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/RTZPqDbm/Whats-App-Image-2026-12-27-at-12-05-42-PM.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/V0GcdkWC/Whats-App-Image-2026-12-27-at-12-05-43-PM.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/Cpn877L3/Whats-App-Image-2026-12-27-at-12-05-48-PM-1.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/LDK2LqHr/Whats-App-Image-2026-12-27-at-12-05-48-PM.jpg', category: 'Featured' },
+  { url: 'https://i.ibb.co/XxjpDqkh/Whats-App-Image-2026-12-27-at-12-05-50-PM.jpg', category: 'Featured' },
+
   // Group 1 (12:06:14 – 12:06:16) — Featured
   { url: 'https://i.ibb.co/Gv3y00MN/Whats-App-Image-2026-12-27-at-12-06-14-PM-1.jpg', category: 'Featured' },
   { url: 'https://i.ibb.co/6cgBqVVn/Whats-App-Image-2026-12-27-at-12-06-14-PM-2.jpg', category: 'Featured' },
@@ -95,24 +117,15 @@ export const GALLERY_PHOTOS: GalleryPhoto[] = RAW_PHOTOS.map((item, idx) => {
   };
 });
 
-/** Curated cross-category selection for the Home page preview strip */
-export const HOME_GALLERY_PREVIEW: GalleryPhoto[] = [
-  GALLERY_PHOTOS[0],
-  GALLERY_PHOTOS[2],
-  GALLERY_PHOTOS[10],
-  GALLERY_PHOTOS[12],
-  GALLERY_PHOTOS[17],
-  GALLERY_PHOTOS[24],
-  GALLERY_PHOTOS[30],
-  GALLERY_PHOTOS[36],
-];
+/** Curated 6 Gallery Highlights displayed on the Home page */
+export const HOME_GALLERY_PREVIEW: GalleryPhoto[] = GALLERY_PHOTOS.slice(0, 6);
 
 /** Curated selection for the About page World Peace Summit & Fellowship strip */
 export const ABOUT_SUMMIT_PHOTOS: GalleryPhoto[] = [
-  GALLERY_PHOTOS[1],
-  GALLERY_PHOTOS[4],
-  GALLERY_PHOTOS[11],
-  GALLERY_PHOTOS[14],
   GALLERY_PHOTOS[19],
-  GALLERY_PHOTOS[25],
+  GALLERY_PHOTOS[22],
+  GALLERY_PHOTOS[29],
+  GALLERY_PHOTOS[32],
+  GALLERY_PHOTOS[37],
+  GALLERY_PHOTOS[43],
 ];

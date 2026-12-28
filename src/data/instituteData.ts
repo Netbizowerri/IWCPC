@@ -574,31 +574,31 @@ export const DEPARTMENTS: Department[] = [
 
 export const TESTIMONIALS: Testimonial[] = [
   {
-    id: 't-kelvin',
+    id: 't-chukwuemeka',
     quote:
       'I am incredibly grateful for the transformative experience I had at IWCPC. The courses were enlightening, the faculty was supportive, and the opportunities for hands-on learning were invaluable. IWCPC has equipped me with the skills and confidence to make a meaningful impact in my community and beyond. Thank you for shaping me into a global peace advocate.',
-    name: 'Kelvin Black',
-    origin: 'From Dallas, USA',
+    name: 'Chukwuemeka Okafor',
+    origin: 'From Enugu, Nigeria',
   },
   {
-    id: 't-zasha',
+    id: 't-grace',
     quote:
       'My journey at IWCPC has been nothing short of inspiring. The diversity of perspectives, the engaging discussions, and the practical approach to learning have broadened my understanding of global peace and development. IWCPC\'s commitment to excellence and innovation is truly commendable. I am proud to be part of this dynamic community.',
-    name: 'Zasha Swan',
-    origin: 'From Australia',
+    name: 'Grace Danjuma',
+    origin: 'From Abuja, Nigeria',
   },
   {
-    id: 't-frank',
+    id: 't-oluwaseun',
     quote:
-      'As an international student, IWCPC provided me with a nurturing environment to explore my passion for cultural diplomacy and peace studies. The dedicated faculty and personalized attention helped me grow academically and professionally. IWCPC\'s emphasis on experiential learning has prepared me to tackle real-world challenges with confidence.',
-    name: 'Frank Jones',
-    origin: 'From Japan',
+      'As a dedicated student, IWCPC provided me with a nurturing environment to explore my passion for cultural diplomacy and peace studies. The dedicated faculty and personalized attention helped me grow academically and professionally. IWCPC\'s emphasis on experiential learning has prepared me to tackle real-world challenges with confidence.',
+    name: 'Oluwaseun Adeyemi',
+    origin: 'From Lagos, Nigeria',
   },
   {
-    id: 't-jack',
+    id: 't-ibinabo',
     quote:
       'IWCPC has been a beacon of hope for me. The institute\'s focus on community empowerment and social security resonated deeply with my aspirations. The practical projects and research opportunities allowed me to apply classroom knowledge to real-life situations. IWCPC has not only enriched my academic journey but also inspired me to contribute meaningfully to society.',
-    name: 'Jack Brownn',
-    origin: 'From London, UK',
+    name: 'Ibinabo Briggs',
+    origin: 'From Port Harcourt, Nigeria',
   },
 ];

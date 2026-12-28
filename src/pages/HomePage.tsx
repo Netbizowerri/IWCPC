@@ -12,10 +12,11 @@ import {
   HERO_HIGHLIGHTS,
   INSTITUTE,
 } from '../data/instituteData';
-import { HOME_GALLERY_PREVIEW } from '../data/galleryData';
+import { GALLERY_PHOTOS, HOME_GALLERY_PREVIEW } from '../data/galleryData';
 import { DepartmentVisual } from '../components/DepartmentVisual';
 import { GalleryImageCard } from '../components/GalleryImageCard';
 import { HeroPattern } from '../components/HeroPattern';
+import { PartnersCarousel } from '../components/PartnersCarousel';
 import { TestimonialSection } from '../components/TestimonialSection';
 import { useSavedDepartments } from '../hooks/useSavedDepartments';
 
@@ -215,6 +216,9 @@ export function HomePage() {
         </div>
       </section>
 
+      {/* Infinite Auto-Scrolling Partners Carousel */}
+      <PartnersCarousel />
+
       {/* IWCPC Photo Highlights Strip */}
       <section className="mx-auto max-w-6xl px-6 pt-16 lg:px-8 lg:pt-20">
         <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
@@ -230,12 +234,12 @@ export function HomePage() {
             to="/gallery"
             className="tactile inline-flex items-center gap-1.5 text-sm font-bold text-[#EC6A1E] hover:text-[#D45912]"
           >
-            View All 45 Photos
+            View All {GALLERY_PHOTOS.length} Photos
             <ArrowRight className="h-4 w-4" aria-hidden="true" />
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 gap-4 sm:gap-5 md:grid-cols-4">
+        <div className="grid grid-cols-2 gap-4 sm:gap-5 md:grid-cols-3">
           {HOME_GALLERY_PREVIEW.map((photo) => (
             <GalleryImageCard key={photo.id} photo={photo} to="/gallery" />
           ))}

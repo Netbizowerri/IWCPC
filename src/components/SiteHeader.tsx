@@ -44,10 +44,10 @@ export function SiteHeader() {
         {/* Zone 3: Single primary action */}
         <div className="flex items-center shrink-0">
           <Link
-            to="/account"
-            className="tactile inline-flex items-center justify-center rounded-lg bg-[#0065A8] px-4 py-2 text-xs font-semibold text-white whitespace-nowrap shrink-0 shadow-[0_6px_16px_-6px_rgba(0,101,168,0.55)] hover:bg-[#004E85]"
+            to="/apply"
+            className="tactile inline-flex items-center justify-center rounded-lg bg-[#EC6A1E] px-4 py-2 text-xs font-bold text-white whitespace-nowrap shrink-0 shadow-[0_6px_16px_-6px_rgba(236,106,30,0.65)] hover:bg-[#D45912]"
           >
-            My Account
+            Apply Now
           </Link>
         </div>
       </div>

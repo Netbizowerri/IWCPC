@@ -129,12 +129,40 @@
   animation: pageFadeUp 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
+/* Infinite GPU-composited partners marquee */
+@keyframes iwcpcMarquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.partners-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: iwcpcMarquee 38s linear infinite;
+  will-change: transform;
+}
+
+.partners-marquee-viewport:hover .partners-marquee-track,
+.partners-marquee-viewport:focus-within .partners-marquee-track {
+  animation-play-state: paused;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
   .animate-page-enter {
     animation: none;
+  }
+  .partners-marquee-track {
+    animation: none;
+  }
+  .partners-marquee-viewport {
+    overflow-x: auto;
   }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
